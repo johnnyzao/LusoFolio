@@ -10,7 +10,7 @@
 
 **🪟 Windows x64 · 📦 Versão 0.2.1 · 🎮 CS2 + CSFloat · 💾 Dados locais**
 
-**[⬇️ Descarregar para Windows](https://github.com/Johnnyzao/LusoFolio/raw/refs/heads/main/LusoFolio_0.2.1_x64-setup.exe)**
+**[⬇️ Descarregar para Windows](https://github.com/johnnyzao/LusoFolio/releases/download/v0.2.1/LusoFolio_0.2.1_x64-setup.exe)**
 
 [📸 Ver a aplicação](#galeria) · [✨ Explorar funcionalidades](#funcionalidades) · [🚀 Instalar](#instalar) · [🔐 Privacidade](#privacidade)
 
@@ -79,7 +79,7 @@ A área **Investimentos** encontra-se em manutenção/standby na instalação ob
 
 ### 1. 📦 Descarregar
 
-Descarrega o **[LusoFolio 0.2.1 para Windows x64](https://github.com/Johnnyzao/LusoFolio/raw/refs/heads/main/LusoFolio_0.2.1_x64-setup.exe)**. Antes de abrir o instalador, [confirma que a descarga corresponde ao ficheiro publicado](#verificar-descarga).
+Descarrega o **[LusoFolio 0.2.1 para Windows x64](https://github.com/johnnyzao/LusoFolio/releases/download/v0.2.1/LusoFolio_0.2.1_x64-setup.exe)**. Antes de abrir o instalador, [confirma que a descarga corresponde ao ficheiro publicado](#verificar-descarga).
 
 🪟 **Requisitos:** Windows 10 ou 11, 64 bits; ligação à Internet e uma conta CSFloat para consultar os teus dados.
 
@@ -147,7 +147,7 @@ Este é o repositório de **distribuição da aplicação Windows**: disponibili
 
 **LusoFolio is a Windows desktop application for tracking CS2 purchases, sales and inventory on CSFloat.** Its dashboard, visual inventory, item details and portfolio views connect transaction history with the composition of your collection.
 
-[Download LusoFolio 0.2.1 for Windows x64](https://github.com/Johnnyzao/LusoFolio/raw/refs/heads/main/LusoFolio_0.2.1_x64-setup.exe), verify the SHA-256 above and complete the setup with your own CSFloat API key and SteamID64. Data is stored locally. The observed installation uses manual updates.
+[Download LusoFolio 0.2.1 for Windows x64](https://github.com/johnnyzao/LusoFolio/releases/download/v0.2.1/LusoFolio_0.2.1_x64-setup.exe), verify the SHA-256 above and complete the setup with your own CSFloat API key and SteamID64. Data is stored locally. The observed installation uses manual updates.
 
 Screenshots show the installed version's interface in a local presentation environment with fictional data. They do not show a real account or a live CSFloat connection. The Investments recommendations area is currently on standby in the observed installation.
 
