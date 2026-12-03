@@ -79,7 +79,7 @@ A área **Investimentos** encontra-se em manutenção/standby na instalação ob
 
 ### 1. 📦 Descarregar
 
-Descarrega o **[LusoFolio 0.2.1 para Windows x64](https://github.com/Johnnyzao/LusoFolio/raw/refs/heads/main/LusoFolio_0.2.1_x64-setup.exe)**, confirma o hash abaixo e executa o instalador.
+Descarrega o **[LusoFolio 0.2.1 para Windows x64](https://github.com/Johnnyzao/LusoFolio/raw/refs/heads/main/LusoFolio_0.2.1_x64-setup.exe)**. Antes de abrir o instalador, [confirma que a descarga corresponde ao ficheiro publicado](#verificar-descarga).
 
 🪟 **Requisitos:** Windows 10 ou 11, 64 bits; ligação à Internet e uma conta CSFloat para consultar os teus dados.
 
@@ -116,6 +116,7 @@ Depois, começa pelo **Dashboard**, explora o **Inventory** e abre uma peça par
 As imagens deste README foram preparadas separadamente com dados fictícios, sem publicar a base de dados, a API key ou o identificador Steam de uma conta real.
 
 <a name="verificação-do-instalador"></a>
+<a name="verificar-descarga"></a>
 
 ## 🔎 Verificar a descarga
 
@@ -125,11 +126,13 @@ SHA-256 do ficheiro `LusoFolio_0.2.1_x64-setup.exe` incluído neste repositório
 CF02499224809055F94412EEB8BD73BA70FA463B9797782F607B72189F74165F
 ```
 
-No PowerShell, na pasta onde guardaste o instalador:
+Abre a pasta onde guardaste o instalador no Explorador de Ficheiros. Na barra de endereços, escreve `powershell` e prime Enter para abrir o PowerShell nessa pasta. Depois, executa:
 
 ```powershell
-Get-FileHash .\LusoFolio_0.2.1_x64-setup.exe -Algorithm SHA256
+(Get-FileHash -LiteralPath 'LusoFolio_0.2.1_x64-setup.exe' -Algorithm SHA256).Hash
 ```
+
+Se o valor devolvido corresponder ao SHA-256 acima, podes avançar com a instalação. Se for diferente, não abras o ficheiro. Descarrega-o novamente a partir deste repositório e repete a verificação.
 
 <a name="requisitos"></a>
 
