@@ -159,7 +159,7 @@ Screenshots show the installed version's interface in a local presentation envir
 
 [💻 GitHub](https://github.com/Johnnyzao) · [📷 Instagram](https://www.instagram.com/j0hnny._.zao/)
 
-Encontraste um erro na instalação, na sincronização ou na interface? [Reporta o problema no GitHub](https://github.com/johnnyzao/LusoFolio/issues/new?template=reportar-problema.yml) com a versão e os passos para o reproduzir. As issues são públicas. Não incluas a tua API key do CSFloat, ficheiros da base de dados nem dados da tua conta.
+Encontraste um erro na instalação, na sincronização ou na interface? [Reporta o problema nas Issues do GitHub](https://github.com/johnnyzao/LusoFolio/issues) com a versão e os passos para o reproduzir. As issues são públicas. Não incluas a tua API key do CSFloat, ficheiros da base de dados nem dados da tua conta.
 
 LusoFolio é um projeto independente, sem afiliação oficial ao CSFloat ou à Valve. CS2, marcas e imagens dos itens pertencem aos respetivos titulares. O ícone original da aplicação foi preservado; a capa combina essa identidade com uma vista de demonstração do produto. [Origem das imagens e âmbito da validação](docs/images/README.md).
 
